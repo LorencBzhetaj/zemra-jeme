@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  /* Palette */
+  --cream: #fbf1ea;
+  --cream-deep: #f3e3d6;
+  --blush: #f0d3d6;
+  --wine: #7a1f3a;
+  --wine-deep: #5c1329;
+  --plum-ink: #33212a;
+  --gold: #b98b4e;
+  --gold-soft: #d9bd8d;
+  --midnight: #241119;
+  --midnight-deep: #180b12;
+
+  --font-display: "Dancing Script", cursive;
+  --font-body: "Cormorant Garamond", serif;
+  --font-ui: "Inter", sans-serif;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  background: var(--cream);
+  color: var(--plum-ink);
+  overscroll-behavior-y: none;
+}
+
+body {
+  font-family: var(--font-body), serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--wine);
+  color: var(--cream);
+}
